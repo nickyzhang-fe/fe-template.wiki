@@ -61,3 +61,12 @@ module.exports = {
 }
 ```
 
+### 配置 `eslint`
+
+在 `vscode` 的 `setting.json` 中配置
+```
+"editor.formatOnSave": true, // 文件自动保存
+"editor.codeActionsOnSave": { // 保存时自动修复eslint
+    "source.fixAll": true,
+},
+```
