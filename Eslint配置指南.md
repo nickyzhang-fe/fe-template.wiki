@@ -28,13 +28,21 @@ npm install vite-plugin-eslint -D
 如果需要支持 `TypeScript` 需要安装 `@typescript-eslint/eslint-plugin`
 
 ```
-npm install @typescript-eslint/eslint-plugin -D
+npm install @typescript-eslint/eslint-plugin @vue/eslint-config-typescript -D
 ```
 同时需要安装相应的 `TypeScript` 解析器
 
 ```
 npm install @typescript-eslint/parser -D
 ```
+
+### prettier
+
+```
+npm install prettier eslint-plugin-prettier @vue/eslint-config-prettier -D
+```
+
+`@vue/eslint-config-prettier` 是对 `@vue/eslint-config-prettier` 的集成，安装任意一个即可
 
 ### 配置文件
 
@@ -52,9 +60,10 @@ module.exports = {
     },
   },
   extends: [
+    'eslint:recommended',
     'plugin:@typescript-eslint/eslint-recommended', // typescript推荐规则
     'plugin:vue/vue3-recommended', // eslint-plugin-vue 推荐规则
-    'prettier',
+    'prettier', // eslint-config-prettier
     'plugin:prettier/recommended',
   ],
   plugins: ['vue'] // 代表使用的 eslint-plugin-vue插件
@@ -64,9 +73,9 @@ module.exports = {
 ### 配置 `eslint`
 
 在 `vscode` 的 `setting.json` 中配置
-```
+```javascript
 "editor.formatOnSave": true, // 文件自动保存
-"editor.codeActionsOnSave": { // 保存时自动修复eslint
+"editor.codeActionsOnSave": {  Automatically fix eslint when saved
     "source.fixAll": true,
 },
 ```
