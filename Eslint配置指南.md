@@ -44,6 +44,8 @@ npm install prettier eslint-plugin-prettier @vue/eslint-config-prettier -D
 
 `@vue/eslint-config-prettier` 是对 `@vue/eslint-config-prettier` 的集成，安装任意一个即可
 
+使用 `eslint-config-prettier` 来解决 `prettier` 和 `eslint` 冲突问题，将部门 `eslint` 规则禁用了，使用 `eslint-plugin-prettier` 将 `prettier` 作为 `ESLint` 的规则来使用，同时可通过 `eslint --fix` 来修复。
+
 ### 配置文件
 
 在根目录创建 `.eslintrc.js` 文件，内容如下：
@@ -63,7 +65,6 @@ module.exports = {
     'eslint:recommended',
     'plugin:@typescript-eslint/eslint-recommended', // typescript推荐规则
     'plugin:vue/vue3-recommended', // eslint-plugin-vue 推荐规则
-    'prettier', // eslint-config-prettier
     'plugin:prettier/recommended',
   ],
   plugins: ['vue'] // 代表使用的 eslint-plugin-vue插件
