@@ -1,5 +1,3 @@
-## Eslint配置指南
-
 ### eslint-plugin-vue
 `eslint` 官方支持的 `Vue` 插件，详情请戳[这里](https://eslint.vuejs.org/)  
 本次使用 `eslint-plugin-vue`，需要使用 `eslint` 依赖
